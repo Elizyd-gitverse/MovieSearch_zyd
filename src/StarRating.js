@@ -113,3 +113,4 @@ function Star({onHnadleRate, full, onHoverIn, onHoverOut, color, size}) {
      
     )
 }
+console.log("new Folder")
