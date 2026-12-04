@@ -350,6 +350,14 @@ body {
   justify-content: center;
 }
 
+@media(max-width:48em) {
+
+  html {
+  font-size: 45.5%;
+}
+  
+
+}
 
 /* Tablet */
 @media(max-width: 62em) {
@@ -362,34 +370,15 @@ body {
   }
 }
 
+
 /* mobile */
-@media(max-width:48em) {
-  .nav-bar {
-    gap: 1rem
-  } 
 
-   .search {
-    width: 15rem;
+
+/* @media(max-width:48em) {
+  html {
+  font-size: 20.5%;
   }
-
-  .search::placeholder {
-  font-size: 1.4rem;
-}
-
-  .logo {
-    gap: 0.1rem
-  }
-
-  .logo h1 {
-    font-size: 2rem;
-  }
-
-  .num-results {
-    font-size: 1.4rem;
-  }
-
-
-}
+} */
 
 
 

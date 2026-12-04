@@ -85,7 +85,7 @@ function NavBar({children}) {
 function Logo() {
   return (
     <div className="logo">
-      <span role="img">🍿</span>
+      <span className="popcorn" role="img">🍿</span>
       <h1>usePopcorn</h1>
     </div>
   )
