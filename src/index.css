@@ -354,9 +354,21 @@ body {
 
   html {
   font-size: 45.5%;
-}
-  
+  } 
 
+  .btn-delete {
+    top: 4.5rem
+  }
+  
+  .summary div {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .star {
+    width: 1.4rem !important;
+    height: 1.4rem !important;
+  }
 }
 
 /* Tablet */
