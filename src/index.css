@@ -35,6 +35,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
+  column-gap: 4rem;
   height: 7.2rem;
   padding: 0 3.2rem;
   background-color: var(--color-primary);
@@ -348,6 +349,69 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+
+/* Tablet */
+@media(max-width: 62em) {
+  .search {
+    width: 30rem;
+  }
+
+  .num-results {
+    justify-self: center;
+  }
+}
+
+/* mobile */
+@media(max-width:48em) {
+  .nav-bar {
+    gap: 1rem
+  } 
+
+   .search {
+    width: 15rem;
+  }
+
+  .search::placeholder {
+  font-size: 1.4rem;
+}
+
+  .logo {
+    gap: 0.1rem
+  }
+
+  .logo h1 {
+    font-size: 2rem;
+  }
+
+  .num-results {
+    font-size: 1.4rem;
+  }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /*
 SPACING SYSTEM (px)
