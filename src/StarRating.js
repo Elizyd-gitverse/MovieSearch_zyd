@@ -5,7 +5,7 @@ import PropTypes from 'prop-types'
 const constainerStar = {
     display: 'flex',
     alignItems: 'center',
-    gap: '16px'
+    gap: '10px'
 }
 
 const starContainerStyle = {
@@ -69,7 +69,7 @@ export default function StarRating({maxRating = 5, color = '#fcc419', size = 48,
              size={size}
              key={key}/>)}
            </div>
-           <p style={textStyle}>{message.length === maxRating ? message[tempRating ? tempRating - 1 : rating - 1]: tempRating || rating || ''}</p>
+           <p className="starText" style={textStyle}>{message.length === maxRating ? message[tempRating ? tempRating - 1 : rating - 1]: tempRating || rating || ''}</p>
         </div>
     )
 }
